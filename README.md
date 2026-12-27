@@ -39,7 +39,7 @@ One screen says how good the night is and what to look for first. Cloud, dust an
 
 ## بالعربية
 
-<img src="images/arabic.webp" alt="ثلاث شاشات من مرصاد: ليلتك، وخريطة السماء، والسماء العربية وفيها سهيل." width="100%">
+<p><img src="images/arabic.webp" alt="ثلاث شاشات من مرصاد: ليلتك، وخريطة السماء، والسماء العربية وفيها سهيل." width="100%"></p>
 
 **مِرصاد** يخبرك بما فوقك الليلة، وأين تذهب لتراه، وما الذي تنظر إليه.
 
