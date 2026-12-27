@@ -1,57 +1,63 @@
 <p align="center">
-  <img src="images/banner.jpg" alt="Mirsad: the night sky over Saudi Arabia, in Arabic and English. The Kingdom drawn as a honeycomb of sky scores, its cities glowing in gold." width="100%">
+  <img src="images/hero.webp" alt="Mirsad, the night sky over Saudi Arabia. The Kingdom seen from space at night: cities glow gold, dark desert is blue, and each name carries its sky score." width="100%">
 </p>
 
 <p align="center">
-  <b>Mirsad (مِرصاد) tells you what is above you tonight, where to go to see it, and what you are looking at.</b><br>
-  A stargazing app in Arabic and English, made for Saudi Arabia. Most of it works with no internet.
+  <b>What is above you tonight, where to go to see it, and what you are looking at.</b><br>
+  A stargazing app in Arabic and English. Most of it works with no internet.
 </p>
 
 <p align="center">
-  <a href="https://mirsad.space"><b>mirsad.space</b></a>
+  <a href="https://mirsad.space"><b>mirsad.space</b></a> &nbsp;&nbsp;&nbsp; <a href="#بالعربية"><b>بالعربية</b></a>
 </p>
 
-<img src="images/screens.jpg" alt="Five screens: tonight, the 3D sky in Arabic, the sky map, the weather and the events page in Arabic." width="100%">
+## Find a dark sky
 
-## What it does
+<img src="images/map.webp" alt="Moving picture of the sky map. As the slider moves, city lights and bright areas switch off until only the darkest skies of Saudi Arabia are left." width="100%">
 
-**The sky, live.** Hold up your phone and the stars, planets, Moon and satellites sit where they really are, over desert dunes or your own camera. 2.4 million stars are stored on the phone. The constellations of six cultures are included, among them the Arabian sky and its lunar mansions.
+Move the slider and the bright places switch off, one by one, until only the darkest skies are left. Tap any point in Saudi Arabia for its sky score out of 100, worked out from satellite data. 80 chosen places are marked with stars.
 
-**A sky score for the whole Kingdom.** Tap any point in Saudi Arabia and see how dark its sky is, out of 100. The Kingdom is drawn as a honeycomb worked out from satellite data: cities stand up in gold, and a slider hides everything that is too bright. 80 chosen places are marked with stars.
+## Hold it up to the sky
 
-**Tonight.** One screen that says whether it is a good night, what to look at first and when. Cloud, dust and moonlight are all counted.
+<img src="images/sky.webp" alt="The 3D sky: the constellation Leo with its drawing and lines, the Moon, Jupiter and Mars beside it, and a time slider below." width="100%">
 
-**Never miss it.** Eclipses, meteor showers, Moon and planet meetings, and passes of the space station, worked out for where you are, with reminders.
+Stars, planets, the Moon and satellites sit where they really are, over desert dunes or your own camera. Slide through time and watch the sky turn. 2.4 million stars are kept on the phone, with the constellations of six cultures, among them the Arabian sky and its lunar mansions.
 
-**Learn by looking.** 24 short lessons, ten of them with moving pictures, a field guide, star hunts and challenges you finish under the real sky.
+## Know if tonight is worth it
 
-**Made for the dark.** A red night mode, large buttons, and right-to-left Arabic throughout.
+<img src="images/night.webp" alt="Three screens: tonight's score with Saturn to look for, the weather, and the Moon passing Jupiter tonight with a countdown." width="100%">
 
-<img src="images/screens-2.jpg" alt="Five more screens: only the darkest skies on the map, Riyadh close up, a nature reserve near AlUla in Arabic, the lessons, and the Arabian sky page in Arabic." width="100%">
+One screen says how good the night is and what to look for first. Cloud, dust and moonlight all count. Eclipses, meteor showers and space station passes are worked out for where you stand, with reminders.
+
+## Learn by looking
+
+<img src="images/learn.webp" alt="Three screens: a lesson on the dark seas of the Moon, the space station over the Earth right now, and a lesson on the Milky Way." width="100%">
+
+24 short lessons, ten of them with moving pictures, then star hunts and challenges you finish outside under the real sky. A red mode keeps your eyes used to the dark.
 
 <div dir="rtl">
 
 ## بالعربية
 
+<img src="images/arabic.webp" alt="ثلاث شاشات من مرصاد: ليلتك، وخريطة السماء، والسماء العربية وفيها سهيل." width="100%">
+
 **مِرصاد** يخبرك بما فوقك الليلة، وأين تذهب لتراه، وما الذي تنظر إليه.
 
+- **سماء مظلمة قريبة منك:** حرّك الشريط فتنطفئ الأماكن المضيئة حتى لا يبقى إلا أظلم سماء. واضغط أي نقطة في السعودية لترى درجة سمائها من 100.
 - **السماء كما هي الآن:** ارفع هاتفك وسترى النجوم والكواكب والقمر والأقمار الصناعية في أماكنها الحقيقية، ومعها سماء العرب ومنازل القمر.
-- **درجة سماء لكل المملكة:** اضغط أي نقطة في السعودية لترى مدى ظلام سمائها من 100.
-- **ليلتك:** هل تصلح للرصد؟ وماذا ترى أولاً، ومتى؟ مع حساب الغيوم والغبار وضوء القمر.
+- **ليلتك:** هل تصلح للرصد؟ وماذا ترى أولاً؟ مع حساب الغيوم والغبار وضوء القمر.
 - **الأحداث:** الخسوف والكسوف والشهب ومرور محطة الفضاء، محسوبة لموقعك مع التذكير بها.
-- **تعلّم:** 24 درساً قصيراً، ودليل ميداني، وتحديات تنجزها تحت السماء.
+- **تعلّم:** 24 درساً قصيراً، وتحديات تنجزها تحت السماء.
 
 يعمل معظم التطبيق من دون إنترنت.
 
 </div>
 
-## How it is built
-
-React, TypeScript, three.js and MapLibre, packed as a phone app with Capacitor. Positions of the Sun, Moon and planets come from Astronomy Engine. The star list, the sky scores and the honeycomb are all worked out on the phone, so they keep working in the desert.
-
 ## Where it stands
 
-Mirsad is in its last tests before the first release. This page shows the app; its source code is private. Questions are welcome at [support@mirsad.space](mailto:support@mirsad.space).
+Mirsad is in its last tests before the first release, for iPhone and Android. This page shows the app; its source code is private. Questions are welcome at [support@mirsad.space](mailto:support@mirsad.space).
+
+It is built with React, TypeScript, three.js, MapLibre and Capacitor. The star list, the sky scores and the map are stored on the phone, so they keep working in the desert.
 
 ## Credits
 
@@ -61,7 +67,7 @@ Mirsad is in its last tests before the first release. This page shows the app; i
 - **Constellation drawings:** Sidney Hall (1825) and Johannes Hevelius (1690), public domain, via Wikimedia Commons.
 - **Weather:** [Open-Meteo](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Roads on the map:** [OpenFreeMap](https://openfreemap.org), © [OpenMapTiles](https://www.openmaptiles.org/), © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors.
-- **Saturn:** NASA/JPL/Space Science Institute. **Moon, Milky Way and Earth:** NASA. NASA does not endorse Mirsad.
+- **Saturn:** NASA/JPL/Space Science Institute. **Moon, Milky Way, and the Earth by day and night:** NASA. NASA does not endorse Mirsad.
 - **Desert horizon:** Wolfgang Hasselmann, Unsplash.
 
 The full list is inside the app.
