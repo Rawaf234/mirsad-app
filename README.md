@@ -13,11 +13,11 @@
 
 ## Find a dark sky
 
-<img src="images/map.webp" alt="Three screens: Saudi Arabia at night with a sky score for each town and a list of where to go tonight, the way from AlUla to a dark reserve 69 km away, and the drive with the next turn." width="100%">
+<img src="images/map.webp" alt="Three screens: Saudi Arabia at night with a sky score for each town and a list of where to go tonight, Riyadh drawn by the lights of its own streets, and the card of a dark valley near Tabuk." width="100%">
 
-Tap any point in Saudi Arabia for its sky score out of 100, worked out from satellite data. Mirsad can also pick where to go tonight, by darkness, clouds, moonlight and the length of the drive.
+Tap any point in Saudi Arabia for its sky score out of 100, worked out from satellite data. Mirsad can also pick where to go tonight, by darkness, clouds, moonlight and distance.
 
-Then it takes you there. The roads, streets and desert tracks of the whole Kingdom are inside the app, so searching for a place, finding the way and following it turn by turn all work with no internet. If the road ends before the place does, it says so and by how much.
+Come closer and the lights become streets: every town is drawn by the lamps along its own roads, each as bright as NASA's satellites see that spot. The map and its search are inside the app, so they work with no internet.
 
 ## Hold it up to the sky
 
@@ -46,7 +46,7 @@ One screen says how good the night is and what to look for first. Cloud, dust an
 **مِرصاد** يخبرك بما فوقك الليلة، وأين تذهب لتراه، وما الذي تنظر إليه.
 
 - **سماء مظلمة قريبة منك:** اضغط أي نقطة في السعودية لترى درجة سمائها من 100، أو دع مرصاد يقترح أين تذهب الليلة.
-- **الطريق إليها:** طرق المملكة وشوارعها ودروبها الصحراوية داخل التطبيق، فتبحث عن المكان وتصل إليه خطوة بخطوة من دون إنترنت.
+- **الخريطة:** المملكة ليلاً، وكل مدينة مرسومة بأضواء شوارعها كما تراها أقمار ناسا الصناعية. اقترب فتظهر الشوارع والدروب، والبحث يعمل من دون إنترنت.
 - **السماء كما هي الآن:** ارفع هاتفك وسترى النجوم والكواكب والقمر والأقمار الصناعية في أماكنها الحقيقية، ومعها سماء العرب ومنازل القمر.
 - **ليلتك:** هل تصلح للرصد؟ وماذا ترى أولاً؟ مع حساب الغيوم والغبار وضوء القمر.
 - **الأحداث:** الخسوف والكسوف والشهب ومرور محطة الفضاء، محسوبة لموقعك مع التذكير بها.
@@ -69,7 +69,7 @@ It is built with React, TypeScript, three.js, MapLibre and Capacitor. The star l
 - **Constellation lines:** [Stellarium sky cultures](https://github.com/Stellarium/stellarium-skycultures), CC BY-SA.
 - **Constellation drawings:** Sidney Hall (1825) and Johannes Hevelius (1690), public domain, via Wikimedia Commons.
 - **Weather:** [Open-Meteo](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Roads and directions:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, under the [ODbL](https://opendatacommons.org/licenses/odbl/). Map drawn from [Protomaps](https://protomaps.com), road data from [Geofabrik](https://www.geofabrik.de).
+- **Streets, border and place names:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, under the [ODbL](https://opendatacommons.org/licenses/odbl/). Map drawn from [Protomaps](https://protomaps.com), street and border data from [Geofabrik](https://www.geofabrik.de).
 - **Saturn:** NASA/JPL/Space Science Institute. **Moon, Milky Way, and the Earth by day and night:** NASA. NASA does not endorse Mirsad.
 - **Desert horizon:** Wolfgang Hasselmann, Unsplash.
 
